@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Stock Widget Demo</title>
+  <script src="stock-ticker-stream.js" defer></script>
+</head>
+<body>
+  <h1>My Stock Dashboard</h1>
+
+  <!-- Point this to your Python server -->
+  <stock-ticker-stream ws-url="ws://localhost:8765"></stock-ticker-stream>
+</body>
+</html>
